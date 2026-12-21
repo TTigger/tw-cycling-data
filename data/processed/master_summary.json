@@ -1,6 +1,6 @@
 {
-  "total_records": 215990,
-  "finishers": 213740,
+  "total_records": 216027,
+  "finishers": 213777,
   "by_platform": {
     "atsport.com.tw": 7385,
     "bravelog.tw": 43423,
@@ -12,7 +12,7 @@
     "focusline.com.tw": 7644,
     "twbike.org": 15404,
     "irunner.biji.co": 47582,
-    "sport-result.com": 3539,
+    "sport-result.com": 3576,
     "taiwanbike.org": 18204
   },
   "finishers_by_platform": {
@@ -26,7 +26,7 @@
     "focusline.com.tw": 7644,
     "twbike.org": 15404,
     "irunner.biji.co": 47582,
-    "sport-result.com": 3539,
+    "sport-result.com": 3576,
     "taiwanbike.org": 18204
   },
   "by_year": {
@@ -46,20 +46,20 @@
     "2023": 33146,
     "2024": 46734,
     "2025": 40181,
-    "2026": 30799
+    "2026": 30836
   },
   "by_gender": {
     "null": 65025,
-    "F": 22629,
-    "M": 128336
+    "F": 22631,
+    "M": 128371
   },
   "by_race_class": {
     "未分類": 38539,
-    "挑戰": 76924,
+    "挑戰": 76957,
     "競賽": 12288,
     "分齡": 45457,
     "女子": 1477,
-    "團體計時": 1372,
+    "團體計時": 1376,
     "電輔車": 357,
     "市民": 5278,
     "市民經典": 5848,
@@ -67,7 +67,7 @@
     "認證": 26312
   },
   "by_series": {
-    "null": 98682,
+    "null": 98719,
     "TBA 長途認證": 26312,
     "環花東國際自行車賽": 12480,
     "戀戀197": 12246,
@@ -93,7 +93,7 @@
     "臺灣KOM太平洋經典賽": 78
   },
   "by_status": {
-    "null": 212917,
+    "null": 212954,
     "FIN": 823,
     "NF": 1134,
     "DNS": 220,
@@ -102,7 +102,7 @@
     "OTL": 7,
     "LAP": 23
   },
-  "distinct_races": 224,
+  "distinct_races": 225,
   "races": [
     {
       "race_key": "彰化經典百K",
@@ -2098,6 +2098,15 @@
         2020
       ],
       "rows": 42
+    },
+    {
+      "race_key": "115年全國自由車揪你123公路挑戰賽",
+      "series": null,
+      "platform": "sport-result.com",
+      "years": [
+        2026
+      ],
+      "rows": 37
     },
     {
       "race_key": "全國自由車【公路】菁英排名賽二成績總表",
