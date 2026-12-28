@@ -5,12 +5,12 @@
  "license": "CC-BY-4.0",
  "attribution": "tw-cycling-data (https://github.com/TTigger/tw-cycling-data)",
  "stats": {
-  "records": 213777,
-  "races": 225,
-  "race_editions": 321,
+  "records": 213994,
+  "races": 226,
+  "race_editions": 322,
   "series": 23,
-  "athletes": 35771,
-  "teams": 1657,
+  "athletes": 35782,
+  "teams": 1658,
   "sources": 12,
   "year_min": 2009,
   "year_max": 2026
