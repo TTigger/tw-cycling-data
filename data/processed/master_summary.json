@@ -1,12 +1,12 @@
 {
-  "total_records": 216027,
-  "finishers": 213777,
+  "total_records": 216314,
+  "finishers": 213994,
   "by_platform": {
     "atsport.com.tw": 7385,
     "bravelog.tw": 43423,
     "criterium.tw": 1957,
     "cyclist.org.tw": 37463,
-    "cycling.org.tw": 4800,
+    "cycling.org.tw": 5087,
     "tsu.com.tw": 24515,
     "e-better.com.tw": 4074,
     "focusline.com.tw": 7644,
@@ -20,7 +20,7 @@
     "bravelog.tw": 43423,
     "criterium.tw": 823,
     "cyclist.org.tw": 37043,
-    "cycling.org.tw": 4104,
+    "cycling.org.tw": 4321,
     "tsu.com.tw": 24515,
     "e-better.com.tw": 4074,
     "focusline.com.tw": 7644,
@@ -46,15 +46,15 @@
     "2023": 33146,
     "2024": 46734,
     "2025": 40181,
-    "2026": 30836
+    "2026": 31123
   },
   "by_gender": {
     "null": 65025,
     "F": 22631,
-    "M": 128371
+    "M": 128658
   },
   "by_race_class": {
-    "未分類": 38539,
+    "未分類": 38826,
     "挑戰": 76957,
     "競賽": 12288,
     "分齡": 45457,
@@ -72,7 +72,7 @@
     "環花東國際自行車賽": 12480,
     "戀戀197": 12246,
     "TIS崇越盃系列": 11216,
-    "96聯賽": 10797,
+    "96聯賽": 11084,
     "捷安特自行車嘉年華": 10505,
     "L'Étape 環法日月潭": 5448,
     "環大臺北自行車挑戰": 4518,
@@ -93,16 +93,16 @@
     "臺灣KOM太平洋經典賽": 78
   },
   "by_status": {
-    "null": 212954,
+    "null": 213171,
     "FIN": 823,
     "NF": 1134,
-    "DNS": 220,
-    "DNF": 856,
-    "DSQ": 10,
-    "OTL": 7,
-    "LAP": 23
+    "OTL": 36,
+    "DNF": 888,
+    "DNS": 227,
+    "LAP": 24,
+    "DSQ": 11
   },
-  "distinct_races": 225,
+  "distinct_races": 226,
   "races": [
     {
       "race_key": "彰化經典百K",
@@ -1360,6 +1360,15 @@
         2025
       ],
       "rows": 299
+    },
+    {
+      "race_key": "115年全國自由車公路錦標賽暨96聯賽台東站全賽事成績總表1224含細項",
+      "series": "96聯賽",
+      "platform": "cycling.org.tw",
+      "years": [
+        2026
+      ],
+      "rows": 287
     },
     {
       "race_key": "LAVA玩賽樂園350自行車挑戰Day2",
